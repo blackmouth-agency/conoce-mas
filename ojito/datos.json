@@ -1,0 +1,59 @@
+{
+  "datos": [
+    {
+      "id": "tapa",
+      "nombre": "la tapa mordida",
+      "img": "img/obj_tapa.webp",
+      "ancho": 25,
+      "pregunta": "¿Para qué es el hueco de la tapa del bolígrafo?",
+      "opciones": ["Para que la tinta baje", "Para que pase aire si te la tragas", "Para chiflar en clase"],
+      "correcta": 1,
+      "respuesta": "El hueco de la tinta es otro: el chiquito que está en el cuerpo. El de la tapa viene de una norma de 1990. Si se te va por la garganta, tienen que pasar ocho litros de aire por minuto. No es garantía, pero da tiempo de llegar al médico.",
+      "video": "https://www.youtube.com/shorts/x7iCClkFFe4"
+    },
+    {
+      "id": "olla",
+      "nombre": "la olla",
+      "img": "img/obj_olla.webp",
+      "ancho": 30,
+      "pregunta": "¿Qué hace que el agua hierva antes?",
+      "opciones": ["Echarle sal", "Mirarla feo", "Ponerle la tapa"],
+      "correcta": 2,
+      "respuesta": "En una prueba de cocina, la olla tapada hirvió casi tres minutos antes. La sal hace lo contrario: sube un poquito el punto de hervor. Échala por el sabor.",
+      "video": "https://www.youtube.com/shorts/UnDrZb64t5U"
+    },
+    {
+      "id": "aluminio",
+      "nombre": "el papel aluminio",
+      "img": "img/obj_aluminio.webp",
+      "ancho": 27,
+      "pregunta": "¿Por qué el papel aluminio brilla por un solo lado?",
+      "opciones": ["Porque lo aplastan de a dos hojas", "Porque ese lado guarda más el calor", "Porque el otro lado está bravo contigo"],
+      "correcta": 0,
+      "respuesta": "Una hoja sola se rompería, así que al final pasan dos juntas por los rodillos. La cara que toca el acero sale brillante y la que toca la otra hoja sale opaca. Para cocinar da igual, menos en el antiadherente: ahí el lado opaco va hacia la comida.",
+      "video": "https://www.youtube.com/shorts/HhJspCvnpcQ"
+    },
+    {
+      "id": "celular",
+      "nombre": "el celular",
+      "img": "img/obj_celular.webp",
+      "ancho": 18,
+      "pregunta": "Despegas sin modo avión. ¿Qué puede pasar?",
+      "opciones": ["Que tumbes el avión", "Que a los pilotos les zumbe el audífono", "Que el avión te pida la clave del wifi"],
+      "correcta": 1,
+      "respuesta": "No hay un solo accidente probado por culpa de un celular. Lo que sí hace es buscar señal a gritos, y los pilotos lo oyen como un mosquito en el oído, justo cuando la torre les da instrucciones.",
+      "video": "https://www.youtube.com/shorts/48KvfitF8zA"
+    },
+    {
+      "id": "ventana",
+      "nombre": "la ventana de avión",
+      "img": "img/obj_ventana.webp",
+      "ancho": 25,
+      "pregunta": "¿Por qué las ventanas de los aviones ya no tienen esquinas?",
+      "opciones": ["Porque el metal se cansaba en las esquinas", "Porque redondas pesan menos", "Porque la gente se peleaba por la esquina"],
+      "correcta": 0,
+      "respuesta": "Cada vuelo infla un poco el avión, y al aterrizar se desinfla. En una esquina todo ese esfuerzo cae en un punto; en una curva se reparte. En 1954 dos aviones Comet se partieron en pleno vuelo, y de ahí salió la lección.",
+      "video": "https://www.youtube.com/shorts/9c7aIZ_Xvds"
+    }
+  ]
+}
